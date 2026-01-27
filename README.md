@@ -4,11 +4,11 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=poppins&size=32&lines=Fullstack+Web+Developer;React+Js+|+MERN+Stack+Developer;NodeJs+Developer+🌟)](https://git.io/typing-svg)
 
-- 🌱 I’m currently working in WeRNS It Sol. as Full Stack Developer.
-- 🥅 2024 Goals: Move to NextJs , 1000 DSA problems on Leetcode , System Design , 10-20 LPA 😄 .
+- 🌱 I’m currently working in Emizentech as Full Stack Developer.
+- 🥅 2026 Goals: 1000 DSA problems on Leetcode , System Design .
 - ⚡ Hobbies: I love to listen music , code and exploring new technologies.
 - 💬 About: I enjoy building sites & apps. 🌟.
-- 📫 Reach me: https://www.linkedin.com/in/shivraj-singh-rathore-ba9b57275 ,  rajrat303@gmail.com 
+- 📫 Reach me: https://www.linkedin.com/in/shivraj-singh-rathore-ba9b57275 ,  shivrajsingh766500@gmail.com
 
 - ### Languages and Tools :
 
